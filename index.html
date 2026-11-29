@@ -2,330 +2,96 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#d7d9dc">
+<meta name="description" content="Rahul Kumar — Founder of Atelier OG. Design, digital, data and automation solutions.">
 <title>Rahul Kumar | Atelier OG</title>
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <style>
-*{
-  box-sizing:border-box;
-}
-
-body{
-  margin:0;
-  min-height:100vh;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  background:#090909;
-  color:#fff;
-  font-family:Arial,Helvetica,sans-serif;
-  padding:20px;
-}
-
-.card{
-  width:min(430px,100%);
-  overflow:hidden;
-  border:1px solid #b88a28;
-  border-radius:24px;
-  background:linear-gradient(145deg,#151515,#050505);
-  box-shadow:0 25px 70px #000;
-  position:relative;
-}
-
-.top{
-  padding:28px 24px 18px;
-  text-align:center;
-}
-
-.logo{
-  width:245px;
-  max-width:82%;
-  height:auto;
-  margin:0 auto 10px;
-  display:block;
-}
-
-.line{
-  height:1px;
-  background:linear-gradient(
-    90deg,
-    transparent,
-    #c99a35,
-    transparent
-  );
-  margin:8px 0 24px;
-}
-
-.name{
-  font-size:29px;
-  font-weight:700;
-  margin:0;
-}
-
-.role{
-  color:#d3a33e;
-  letter-spacing:2px;
-  font-size:12px;
-  margin-top:7px;
-  font-weight:700;
-}
-
-.company{
-  color:#aaa;
-  letter-spacing:3px;
-  font-size:12px;
-  margin-top:5px;
-  font-weight:600;
-}
-
-.tag{
-  color:#aaa;
-  font-size:13px;
-  margin:12px 0 20px;
-}
-
-
-/* CLICKABLE ACTION BUTTONS */
-
-.actions{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:10px;
-  padding:0 20px 22px;
-}
-
-.btn{
-  text-decoration:none;
-  color:#fff;
-  border:1px solid #444;
-  border-radius:12px;
-  padding:13px 10px;
-  font-size:14px;
-  font-weight:600;
-  text-align:center;
-  background:#111;
-  transition:0.2s ease;
-}
-
-.btn:hover{
-  border-color:#c79732;
-  transform:translateY(-1px);
-}
-
-.btn.primary{
-  background:#c79732;
-  color:#080808;
-  border-color:#c79732;
-}
-
-
-/* NON-CLICKABLE INFORMATION */
-
-.details{
-  border-top:1px solid #282828;
-  padding:20px;
-}
-
-.detail{
-  display:flex;
-  gap:14px;
-  align-items:center;
-  padding:15px 4px;
-  border-bottom:1px solid #222;
-}
-
-.detail:last-child{
-  border-bottom:none;
-}
-
-.icon{
-  width:34px;
-  min-width:34px;
-  text-align:center;
-  color:#d2a03a;
-  font-size:18px;
-}
-
-.detail span{
-  color:#eee;
-  font-size:14px;
-  word-break:break-word;
-}
-
-
-/* ATELIER OG SUMMARY */
-
-.services{
-  margin:4px 20px 20px;
-  padding:17px;
-  border-radius:15px;
-  background:#101010;
-  border:1px solid #252525;
-}
-
-.services h3{
-  margin:0 0 12px;
-  font-size:14px;
-  color:#d2a03a;
-  letter-spacing:1px;
-}
-
-.services p{
-  margin:0;
-  color:#bbb;
-  font-size:13px;
-  line-height:1.8;
-}
-
-
-/* FOOTER */
-
-.footer{
-  text-align:center;
-  padding:18px;
-  color:#777;
-  font-size:11px;
-  letter-spacing:1px;
-  border-top:1px solid #222;
-}
+:root{--platinum:#e5e7e9;--silver:#aeb3ba;--graphite:#202329;--ink:#111317;--muted:#626871;--line:#b8bdc4}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:28px 16px;display:grid;place-items:center;background:radial-gradient(ellipse at 18% 5%,#fff 0,#e5e7e9 34%,#c4c8cd 100%);font-family:Montserrat,Arial,sans-serif;color:var(--graphite)}
+.card{width:min(100%,470px);overflow:hidden;border:1px solid #fff;border-radius:30px;background:linear-gradient(145deg,#f7f8f9,#d9dce0 58%,#eef0f2);box-shadow:0 28px 75px #252a3233, inset 0 1px 0 #fff;position:relative}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:8px;background:linear-gradient(90deg,#747b84,#fff,#9ba1a9,#fff,#747b84)}
+header{text-align:center;padding:34px 25px 18px}
+.logo{display:block;width:min(78%,285px);height:auto;margin:0 auto 12px;filter:drop-shadow(0 8px 9px #34394222)}
+.kicker{font-size:10px;letter-spacing:4px;color:#737982;font-weight:700}
+.rule{height:1px;background:linear-gradient(90deg,transparent,#858b93,transparent);margin:22px 0}
+h1{font-size:30px;letter-spacing:1.2px;margin:0;color:#202329;font-weight:800}
+.role{margin-top:9px;font-size:11px;letter-spacing:3px;font-weight:700;color:#626871}
+.company{font-size:12px;letter-spacing:4px;margin-top:7px;font-weight:700;color:#3c4149}
+.tag{margin:15px 0 0;font-size:12px;color:#626871;letter-spacing:.5px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:18px 22px 22px}
+.btn{display:flex;justify-content:center;align-items:center;min-height:46px;padding:12px 9px;border:1px solid #aeb3ba;border-radius:13px;text-decoration:none;color:#30353d;font-size:12px;font-weight:700;background:linear-gradient(145deg,#fafbfc,#d8dbe0);box-shadow:0 3px 9px #252a3210;transition:.18s}
+.btn.primary{background:linear-gradient(135deg,#30343b,#111419);color:#f5f6f7;border-color:#30343b}
+.btn:active{transform:scale(.98)}
+.details{margin:0 20px;border-top:1px solid #b8bdc4;border-bottom:1px solid #b8bdc4;padding:8px 2px}
+.detail{display:flex;gap:13px;align-items:center;padding:13px 8px;border-bottom:1px solid #c9cdd2}
+.detail:last-child{border:0}
+.icon{width:28px;text-align:center;color:#505761;font-size:17px}
+.detail a,.detail span{color:#343941;text-decoration:none;font-size:12px;overflow-wrap:anywhere}
+.services{margin:20px 20px 16px;padding:18px;border:1px solid #c3c8ce;border-radius:17px;background:linear-gradient(145deg,#f5f6f7,#d9dce0);text-align:center}
+.services h2{font-size:12px;letter-spacing:3px;margin:0 0 10px;color:#30353c}
+.services p{font-size:11px;line-height:1.9;color:#626871;margin:0}
+.qr-wrap{padding:4px 20px 22px;text-align:center}
+.qr-title{font-size:10px;letter-spacing:2.5px;font-weight:700;color:#555c65;margin-bottom:12px}
+.qr-shell{display:inline-flex;padding:13px;background:#fff;border:1px solid #c3c8ce;border-radius:17px;box-shadow:0 7px 20px #20232918;position:relative}
+#qrcode{width:164px;height:164px}
+#qrcode img,#qrcode canvas{width:164px!important;height:164px!important;display:block}
+.qr-logo{position:absolute;width:43px;height:43px;object-fit:contain;left:50%;top:50%;transform:translate(-50%,-50%);padding:5px;background:#fff;border-radius:8px;border:2px solid #fff}
+.qr-note{font-size:10px;color:#6d737b;margin-top:10px}
+footer{text-align:center;padding:17px;border-top:1px solid #c2c7cd;font-size:9px;letter-spacing:2.5px;color:#727982}
+@media(max-width:360px){h1{font-size:25px}.actions{padding-left:15px;padding-right:15px}.btn{font-size:11px}}
 </style>
 </head>
-
 <body>
-
 <main class="card">
-
-  <!-- HEADER -->
-  <section class="top">
-
-    <img
-      class="logo"
-      src="logo-transparent.png"
-      alt="Atelier OG"
-    >
-
-    <div class="line"></div>
-
-    <h1 class="name">Rahul Kumar</h1>
-
-    <div class="role">FOUNDER</div>
-
-    <div class="company">ATELIER OG</div>
-
-    <p class="tag">
-      Built around your idea.
-    </p>
-
-  </section>
-
-
-  <!-- CLICKABLE ACTION BUTTONS -->
-  <section class="actions">
-
-    <a
-      class="btn primary"
-      href="tel:+918709523430"
-    >
-      📞 Call
-    </a>
-
-    <a
-      class="btn primary"
-      href="https://wa.me/918709523430?text=Hello%20Rahul%2C%20I%27d%20like%20to%20know%20more%20about%20Atelier%20OG%27s%20services."
-      target="_blank"
-    >
-      💬 WhatsApp
-    </a>
-
-    <a
-      class="btn"
-      href="mailto:atelierog.co@gmail.com"
-    >
-      ✉ Email
-    </a>
-
-    <a
-      class="btn"
-      href="https://www.google.com/maps/search/?api=1&query=Jamshedpur%2C%20Jharkhand"
-      target="_blank"
-    >
-      📍 Location
-    </a>
-
-  </section>
-
-
-  <!-- NON-CLICKABLE INFORMATION -->
-  <section class="details">
-
-    <div class="detail">
-      <div class="icon">📱</div>
-      <span>8709523430</span>
-    </div>
-
-    <div class="detail">
-      <div class="icon">✉</div>
-      <span>atelierog.co@gmail.com</span>
-    </div>
-
-    <div class="detail">
-      <div class="icon">📍</div>
-      <span>Jamshedpur, Jharkhand</span>
-    </div>
-
-    <div class="detail">
-      <div class="icon">🌐</div>
-      <span>atelierog.github.io</span>
-    </div>
-
-  </section>
-
-
-  <!-- COMPANY SUMMARY -->
-  <section class="services">
-
-    <h3>ATELIER OG</h3>
-
-    <p>
-      Turning ideas into professional designs,
-      smarter data, and digital solutions.
-    </p>
-
-  </section>
-
-
-  <!-- SECONDARY ACTIONS -->
-  <div
-    class="actions"
-    style="padding-top:0"
-  >
-
-    <a
-      class="btn primary"
-      href="rahul-kumar.vcf"
-      download
-    >
-      ＋ Save Contact
-    </a>
-
-    <a
-      class="btn"
-      href="https://atelierog.github.io/"
-      target="_blank"
-    >
-      ↗ Visit Website
-    </a>
-
-  </div>
-
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    DESIGN · DIGITAL · DATA · AUTOMATION
-  </footer>
-
+<header>
+<img class="logo" src="logo-transparent.png" alt="Atelier OG silver monogram and wordmark">
+<div class="kicker">BUSINESS SOLUTIONS</div>
+<div class="rule"></div>
+<h1>Rahul Kumar</h1>
+<div class="role">FOUNDER</div>
+<div class="company">ATELIER OG</div>
+<p class="tag">Built around your idea.</p>
+</header>
+<section class="actions" aria-label="Contact actions">
+<a class="btn primary" href="tel:+918709523430">☎ &nbsp; Call</a>
+<a class="btn primary" href="https://wa.me/918709523430?text=Hello%20Rahul%2C%20I%27d%20like%20to%20know%20more%20about%20Atelier%20OG%27s%20services." target="_blank" rel="noopener">◉ &nbsp; WhatsApp</a>
+<a class="btn" href="mailto:atelierog.co@gmail.com">✉ &nbsp; Email</a>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Jamshedpur%2C%20Jharkhand" target="_blank" rel="noopener">⌖ &nbsp; Location</a>
+</section>
+<section class="details" aria-label="Business contact details">
+<div class="detail"><div class="icon">☎</div><a href="tel:+918709523430">+91 87095 23430</a></div>
+<div class="detail"><div class="icon">✉</div><a href="mailto:atelierog.co@gmail.com">atelierog.co@gmail.com</a></div>
+<div class="detail"><div class="icon">⌖</div><span>Jamshedpur, Jharkhand, India</span></div>
+<div class="detail"><div class="icon">◎</div><a href="https://atelierog.co.in" target="_blank" rel="noopener">atelierog.co.in</a></div>
+</section>
+<section class="services">
+<h2>DESIGN · DIGITAL · DATA · AUTOMATION</h2>
+<p>Turning ideas into professional designs, smarter data, and practical digital solutions.</p>
+</section>
+<section class="actions">
+<a class="btn primary" href="rahul-kumar.vcf" download>＋ &nbsp; Save Contact</a>
+<a class="btn" href="https://atelierog.co.in" target="_blank" rel="noopener">↗ &nbsp; Visit Website</a>
+</section>
+<section class="qr-wrap">
+<div class="qr-title">SCAN TO OPEN THIS DIGITAL CARD</div>
+<div class="qr-shell"><div id="qrcode" aria-label="QR code linking to this digital card"></div><img class="qr-logo" src="logo-transparent.png" alt=""></div>
+<div class="qr-note">Your Atelier OG contact identity</div>
+</section>
+<footer>ATELIER OG &nbsp; • &nbsp; PREMIUM DIGITAL IDENTITY</footer>
 </main>
-
+<script>
+(function(){
+ var target="https://atelierog.github.io/atelier-og-card/";
+ var holder=document.getElementById("qrcode");
+ if(window.QRCode){new QRCode(holder,{text:target,width:164,height:164,colorDark:"#202329",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.H});}
+ else {holder.textContent="Open atelierog.github.io/atelier-og-card/";}
+})();
+</script>
 </body>
 </html>
