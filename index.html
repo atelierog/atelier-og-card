@@ -54,7 +54,7 @@ h1{font-size:29px;letter-spacing:.7px;margin:0;color:#202329;font-weight:800}
 #qrcode{width:176px;height:176px;display:block}
 #qrcode img,#qrcode canvas{width:176px!important;height:176px!important;display:block}
 .qr-logo{position:absolute;width:27px;height:27px;object-fit:contain;left:50%;top:50%;transform:translate(-50%,-50%);padding:3px;background:#fff;border-radius:5px;border:1px solid #d9dce0}
-.qr-note{font-size:11px;color:#505761;margin-top:10px}
+.qr-note{display:inline-block;font-size:11px;color:#414851;margin-top:10px;text-decoration:underline;text-underline-offset:3px}
 footer{text-align:center;padding:16px;border-top:1px solid #c2c7cd;font-size:9px;letter-spacing:2px;color:#505761}
 @media(max-width:360px){h1{font-size:25px}.actions{padding-left:14px;padding-right:14px}.btn{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
@@ -98,7 +98,7 @@ footer{text-align:center;padding:16px;border-top:1px solid #c2c7cd;font-size:9px
 <section class="qr-wrap" aria-label="Digital business card QR code">
 <div class="qr-title">SCAN TO OPEN THIS DIGITAL CARD</div>
 <div class="qr-shell"><div id="qrcode" role="img" aria-label="QR code linking to this digital business card"></div><img class="qr-logo" src="logo-transparent.png" alt=""></div>
-<div class="qr-note">atelierog.github.io/atelier-og-card</div>
+<a class="qr-note" href="https://atelierog.github.io/atelier-og-card/">Open this card directly · atelierog.github.io/atelier-og-card</a>
 <noscript><p class="qr-note">Open this card directly: https://atelierog.github.io/atelier-og-card/</p></noscript>
 </section>
 <footer>ATELIER OG &nbsp;·&nbsp; Jamshedpur, India</footer>
